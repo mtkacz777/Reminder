@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 DatePicker Theme Overlays -->
+    <style name="ThemeOverlay.Reminder.DatePicker.Gray" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorPrimary">@color/picker_primary_gray</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_gray</item>
+        <item name="colorPrimaryContainer">@color/picker_container_gray</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_gray</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.DatePicker.Black" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorPrimary">@color/picker_primary_black</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_black</item>
+        <item name="colorPrimaryContainer">@color/picker_container_black</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_black</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.DatePicker.Red" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorPrimary">@color/picker_primary_red</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_red</item>
+        <item name="colorPrimaryContainer">@color/picker_container_red</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_red</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.DatePicker.Pink" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorPrimary">@color/picker_primary_pink</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_pink</item>
+        <item name="colorPrimaryContainer">@color/picker_container_pink</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_pink</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.DatePicker.Purple" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorPrimary">@color/picker_primary_purple</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_purple</item>
+        <item name="colorPrimaryContainer">@color/picker_container_purple</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_purple</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.DatePicker.DeepPurple" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorPrimary">@color/picker_primary_deep_purple</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_deep_purple</item>
+        <item name="colorPrimaryContainer">@color/picker_container_deep_purple</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_deep_purple</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.DatePicker.Indigo" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorPrimary">@color/picker_primary_indigo</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_indigo</item>
+        <item name="colorPrimaryContainer">@color/picker_container_indigo</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_indigo</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.DatePicker.Blue" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorPrimary">@color/picker_primary_blue</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_blue</item>
+        <item name="colorPrimaryContainer">@color/picker_container_blue</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_blue</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.DatePicker.LightBlue" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorPrimary">@color/picker_primary_light_blue</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_light_blue</item>
+        <item name="colorPrimaryContainer">@color/picker_container_light_blue</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_light_blue</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.DatePicker.Cyan" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorPrimary">@color/picker_primary_cyan</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_cyan</item>
+        <item name="colorPrimaryContainer">@color/picker_container_cyan</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_cyan</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.DatePicker.Teal" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorPrimary">@color/picker_primary_teal</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_teal</item>
+        <item name="colorPrimaryContainer">@color/picker_container_teal</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_teal</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.DatePicker.Green" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorPrimary">@color/picker_primary_green</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_green</item>
+        <item name="colorPrimaryContainer">@color/picker_container_green</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_green</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.DatePicker.LightGreen" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorPrimary">@color/picker_primary_light_green</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_light_green</item>
+        <item name="colorPrimaryContainer">@color/picker_container_light_green</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_light_green</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.DatePicker.Yellow" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorPrimary">@color/picker_primary_yellow</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_yellow</item>
+        <item name="colorPrimaryContainer">@color/picker_container_yellow</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_yellow</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.DatePicker.Amber" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorPrimary">@color/picker_primary_amber</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_amber</item>
+        <item name="colorPrimaryContainer">@color/picker_container_amber</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_amber</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.DatePicker.Orange" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorPrimary">@color/picker_primary_orange</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_orange</item>
+        <item name="colorPrimaryContainer">@color/picker_container_orange</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_orange</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.DatePicker.DeepOrange" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorPrimary">@color/picker_primary_deep_orange</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_deep_orange</item>
+        <item name="colorPrimaryContainer">@color/picker_container_deep_orange</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_deep_orange</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.DatePicker.Brown" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorPrimary">@color/picker_primary_brown</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_brown</item>
+        <item name="colorPrimaryContainer">@color/picker_container_brown</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_brown</item>
+    </style>
+
+    <!-- Material 3 TimePicker Theme Overlays -->
+    <style name="ThemeOverlay.Reminder.TimePicker.Gray" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="colorPrimary">@color/picker_primary_gray</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_gray</item>
+        <item name="colorPrimaryContainer">@color/picker_container_gray</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_gray</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.TimePicker.Black" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="colorPrimary">@color/picker_primary_black</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_black</item>
+        <item name="colorPrimaryContainer">@color/picker_container_black</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_black</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.TimePicker.Red" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="colorPrimary">@color/picker_primary_red</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_red</item>
+        <item name="colorPrimaryContainer">@color/picker_container_red</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_red</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.TimePicker.Pink" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="colorPrimary">@color/picker_primary_pink</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_pink</item>
+        <item name="colorPrimaryContainer">@color/picker_container_pink</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_pink</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.TimePicker.Purple" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="colorPrimary">@color/picker_primary_purple</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_purple</item>
+        <item name="colorPrimaryContainer">@color/picker_container_purple</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_purple</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.TimePicker.DeepPurple" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="colorPrimary">@color/picker_primary_deep_purple</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_deep_purple</item>
+        <item name="colorPrimaryContainer">@color/picker_container_deep_purple</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_deep_purple</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.TimePicker.Indigo" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="colorPrimary">@color/picker_primary_indigo</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_indigo</item>
+        <item name="colorPrimaryContainer">@color/picker_container_indigo</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_indigo</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.TimePicker.Blue" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="colorPrimary">@color/picker_primary_blue</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_blue</item>
+        <item name="colorPrimaryContainer">@color/picker_container_blue</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_blue</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.TimePicker.LightBlue" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="colorPrimary">@color/picker_primary_light_blue</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_light_blue</item>
+        <item name="colorPrimaryContainer">@color/picker_container_light_blue</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_light_blue</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.TimePicker.Cyan" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="colorPrimary">@color/picker_primary_cyan</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_cyan</item>
+        <item name="colorPrimaryContainer">@color/picker_container_cyan</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_cyan</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.TimePicker.Teal" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="colorPrimary">@color/picker_primary_teal</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_teal</item>
+        <item name="colorPrimaryContainer">@color/picker_container_teal</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_teal</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.TimePicker.Green" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="colorPrimary">@color/picker_primary_green</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_green</item>
+        <item name="colorPrimaryContainer">@color/picker_container_green</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_green</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.TimePicker.LightGreen" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="colorPrimary">@color/picker_primary_light_green</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_light_green</item>
+        <item name="colorPrimaryContainer">@color/picker_container_light_green</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_light_green</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.TimePicker.Yellow" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="colorPrimary">@color/picker_primary_yellow</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_yellow</item>
+        <item name="colorPrimaryContainer">@color/picker_container_yellow</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_yellow</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.TimePicker.Amber" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="colorPrimary">@color/picker_primary_amber</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_amber</item>
+        <item name="colorPrimaryContainer">@color/picker_container_amber</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_amber</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.TimePicker.Orange" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="colorPrimary">@color/picker_primary_orange</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_orange</item>
+        <item name="colorPrimaryContainer">@color/picker_container_orange</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_orange</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.TimePicker.DeepOrange" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="colorPrimary">@color/picker_primary_deep_orange</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_deep_orange</item>
+        <item name="colorPrimaryContainer">@color/picker_container_deep_orange</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_deep_orange</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.TimePicker.Brown" parent="ThemeOverlay.Material3.MaterialTimePicker">
+        <item name="colorPrimary">@color/picker_primary_brown</item>
+        <item name="colorOnPrimary">@color/picker_on_primary_brown</item>
+        <item name="colorPrimaryContainer">@color/picker_container_brown</item>
+        <item name="colorOnPrimaryContainer">@color/picker_on_container_brown</item>
+    </style>
+</resources>

@@ -1,0 +1,148 @@
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+def versionMajor = (project.findProperty("APP_VERSION_MAJOR") ?: "0").toString().toInteger()
+def versionMinor = (project.findProperty("APP_VERSION_MINOR") ?: "0").toString().toInteger()
+def versionPatch = (project.findProperty("APP_VERSION_PATCH") ?: "0").toString().toInteger()
+def versionRevision = (project.findProperty("APP_VERSION_REVISION") ?: "0").toString().toInteger()
+
+if (versionMinor < 0 || versionMinor > 99 || versionPatch < 0 || versionPatch > 99 || versionRevision < 0 || versionRevision > 99) {
+    throw new GradleException("APP_VERSION_MINOR, APP_VERSION_PATCH, and APP_VERSION_REVISION must each be between 0 and 99.")
+}
+
+def computedVersionName = (project.findProperty("versionName")
+        ?: "${versionMajor}.${versionMinor}.${versionPatch}").toString()
+def computedVersionCode = (project.findProperty("versionCode")
+        ?: (versionMajor * 1_000_000 + versionMinor * 10_000 + versionPatch * 100 + versionRevision)).toString().toInteger()
+
+def releaseBuildTimeUtc = new Date().format("yyyy-MM-dd HH:mm 'UTC'", TimeZone.getTimeZone("UTC"))
+def gitCommitTimeUtc = providers.exec {
+    commandLine 'git', 'log', '-1', '--format=%cd', '--date=format-local:%Y-%m-%d %H:%M UTC'
+    environment 'TZ', 'UTC0'
+    ignoreExitValue = true
+}.standardOutput.asText.map { it.trim() }.getOrElse("") ?: ""
+def resolvedReleaseBuildTime = gitCommitTimeUtc ?: releaseBuildTimeUtc
+
+def gitHash = providers.exec {
+    commandLine 'git', 'describe', '--always', '--dirty', '--exclude=*'
+    ignoreExitValue = true
+}.standardOutput.asText.map { it.trim() }.getOrElse("") ?: "unknown"
+
+def localProps = new Properties()
+def localPropsFile = rootProject.file("local.properties")
+if (localPropsFile.exists()) {
+    localPropsFile.withInputStream { localProps.load(it) }
+}
+def readConfigValue = { String key ->
+    (localProps.getProperty(key) ?: System.getenv(key) ?: "").trim()
+}
+def googleWebClientId = readConfigValue("GOOGLE_WEB_CLIENT_ID")
+def releaseStoreFile = readConfigValue("RELEASE_STORE_FILE")
+def releaseStorePassword = readConfigValue("RELEASE_STORE_PASSWORD")
+def releaseKeyAlias = readConfigValue("RELEASE_KEY_ALIAS")
+def releaseKeyPassword = readConfigValue("RELEASE_KEY_PASSWORD")
+def hasReleaseSigning = !releaseStoreFile.isEmpty() &&
+        !releaseStorePassword.isEmpty() &&
+        !releaseKeyAlias.isEmpty() &&
+        !releaseKeyPassword.isEmpty()
+
+android {
+    namespace 'app.mtkacz.reminder'
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
+
+    defaultConfig {
+        applicationId "app.mtkacz.reminder"
+        minSdk 33
+        targetSdk 37
+        versionCode computedVersionCode
+        versionName computedVersionName
+
+        buildConfigField "String", "GIT_HASH", "\"${gitHash}\""
+        resValue "string", "google_web_client_id", googleWebClientId
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        javaCompileOptions {
+            annotationProcessorOptions {
+                arguments += ["room.schemaLocation": "$projectDir/schemas".toString()]
+            }
+        }
+    }
+
+    signingConfigs {
+        if (hasReleaseSigning) {
+            release {
+                storeFile rootProject.file(releaseStoreFile)
+                storePassword releaseStorePassword
+                keyAlias releaseKeyAlias
+                keyPassword releaseKeyPassword
+            }
+        }
+    }
+
+    buildTypes {
+        debug {
+            versionNameSuffix "-debug"
+            buildConfigField "String", "BUILD_TIME", "\"debug\""
+        }
+        release {
+            if (hasReleaseSigning) {
+                signingConfig signingConfigs.release
+            }
+            buildConfigField "String", "BUILD_TIME", "\"${resolvedReleaseBuildTime}\""
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            ndk {
+                debugSymbolLevel 'FULL'
+            }
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildFeatures {
+        buildConfig true
+        resValues true
+    }
+
+    testOptions {
+        unitTests.returnDefaultValues = true
+        unitTests.all {
+            useJUnitPlatform()
+        }
+    }
+}
+
+dependencies {
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.room.runtime
+    annotationProcessor libs.room.compiler
+    implementation libs.work.runtime
+    implementation libs.credentials
+    implementation libs.credentials.play.services.auth
+    implementation libs.googleid
+    implementation libs.play.services.auth
+    implementation libs.retrofit
+    implementation libs.converter.gson
+    implementation libs.okhttp
+    implementation libs.gson
+    implementation libs.swiperefreshlayout
+    testImplementation platform(libs.junit.bom)
+    testImplementation libs.junit.jupiter
+    testRuntimeOnly libs.junit.platform.launcher
+    testImplementation(libs.room.testing) {
+        exclude group: 'junit', module: 'junit'
+    }
+    androidTestImplementation libs.espresso.core
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.room.testing
+}

@@ -1,0 +1,394 @@
+<resources>
+    <string name="app_name">Reminder</string>
+    <string name="title_schedule">Schedule</string>
+    <string name="title_day">Day</string>
+    <string name="title_week">Week</string>
+    <string name="title_month">Month</string>
+    <string name="add_task">Add task</string>
+    <string name="edit_task">Edit task</string>
+    <string name="new_task">New task</string>
+    <string name="title_hint">Task title</string>
+    <string name="error_title_required">Title is required</string>
+    <string name="description_hint">Description (optional)</string>
+    <string name="save">Save</string>
+    <string name="confirm">Confirm</string>
+    <string name="ok">OK</string>
+    <string name="close">Close</string>
+    <string name="today">Today</string>
+    <string name="edit">Edit</string>
+    <string name="more_options">More options</string>
+    <string name="select_option">Select an option</string>
+    <string name="select_date">Select date</string>
+    <string name="select_time">Select time</string>
+    <string name="recurrence_none">Does not repeat</string>
+    <string name="recurrence_daily">Daily</string>
+    <string name="recurrence_weekly">Weekly</string>
+    <string name="recurrence_monthly">Monthly</string>
+    <string name="recurrence_yearly">Yearly</string>
+    <string name="recurrence_custom">Custom…</string>
+    <string name="recurrence_custom_title">Custom recurrence</string>
+    <string name="recurrence_daily_lower">daily</string>
+    <string name="recurrence_weekly_lower">weekly</string>
+    <string name="recurrence_monthly_lower">monthly</string>
+    <string name="recurrence_yearly_lower">yearly</string>
+    <string name="recurrence_info_format" translatable="false">%1$s • %2$s ↻</string>
+    <string name="recurrence_title">Recurrence</string>
+    <string name="label_repeat_every">Repeat every</string>
+    <string name="label_repeat_on">Repeats on</string>
+    <string name="default_interval_value" translatable="false">1</string>
+    <string name="day">day</string>
+    <string name="week">week</string>
+    <string name="month">month</string>
+    <string name="year">year</string>
+    <plurals name="recurrence_every_days">
+        <item quantity="one">Every %d day</item>
+        <item quantity="other">Every %d days</item>
+    </plurals>
+    <plurals name="recurrence_every_weeks">
+        <item quantity="one">Every %d week</item>
+        <item quantity="other">Every %d weeks</item>
+    </plurals>
+    <plurals name="recurrence_every_months">
+        <item quantity="one">Every %d month</item>
+        <item quantity="other">Every %d months</item>
+    </plurals>
+    <plurals name="recurrence_every_years">
+        <item quantity="one">Every %d year</item>
+        <item quantity="other">Every %d years</item>
+    </plurals>
+    <string name="recurrence_selected_days">selected days</string>
+    <string name="monday_short">M</string>
+    <string name="tuesday_short">T</string>
+    <string name="wednesday_short">W</string>
+    <string name="thursday_short">T</string>
+    <string name="friday_short">F</string>
+    <string name="saturday_short">S</string>
+    <string name="sunday_short">S</string>
+    <string name="day_mon_abbr">Mon</string>
+    <string name="day_tue_abbr">Tue</string>
+    <string name="day_wed_abbr">Wed</string>
+    <string name="day_thu_abbr">Thu</string>
+    <string name="day_fri_abbr">Fri</string>
+    <string name="day_sat_abbr">Sat</string>
+    <string name="day_sun_abbr">Sun</string>
+    <string name="day_mon_cap_abbr">Mon</string>
+    <string name="day_tue_cap_abbr">Tue</string>
+    <string name="day_wed_cap_abbr">Wed</string>
+    <string name="day_thu_cap_abbr">Thu</string>
+    <string name="day_fri_cap_abbr">Fri</string>
+    <string name="day_sat_cap_abbr">Sat</string>
+    <string name="day_sun_cap_abbr">Sun</string>
+    <string name="cancel">Cancel</string>
+    <string name="done">Done</string>
+    <string name="no_tasks">No tasks</string>
+    <string name="no_tasks_week">No tasks this week</string>
+    <string name="no_tasks_schedule">No scheduled tasks</string>
+    <string name="past_uncompleted_tasks_title">You have uncompleted tasks in the past</string>
+    <string name="past_uncompleted_tasks_subtitle">Scroll up to view them</string>
+    <string name="show_day">Show day</string>
+    <string name="show_week">Show week</string>
+    <string name="week_header_format">Week %1$d, %2$s</string>
+    <string name="label_end_repeat">Ends:</string>
+    <string name="end_forever">Never</string>
+    <string name="end_until_date">On date</string>
+    <string name="end_after_occurrences">After occurrences</string>
+    <string name="select_end_date">Select end date</string>
+    <string name="hint_occurrences_short" translatable="false">10</string>
+    <string name="delete">Delete</string>
+    <string name="undo">Undo</string>
+    <string name="delete_task_title">Delete task</string>
+    <string name="delete_what_question">What would you like to delete?</string>
+    <string name="delete_this_occurrence">This occurrence only</string>
+    <string name="delete_all_occurrences">All tasks in the series</string>
+    <string name="delete_confirmation_one_time">Are you sure you want to delete this task?</string>
+    <string name="task_deleted_snackbar">Task deleted</string>
+    <string name="occurrence_deleted_snackbar">Occurrence deleted</string>
+    <string name="task_restored_snackbar">Task restored</string>
+    <string name="mark_as_completed">Mark as completed</string>
+    <string name="mark_as_active">Mark as active</string>
+    <string name="mark_past_as_completed">Mark past tasks as completed</string>
+    <string name="bulk_edit_toolbar_title">Mark as completed / uncompleted</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="drawer_section_views">Views</string>
+    <string name="drawer_section_data">Data</string>
+    <string name="drawer_section_app">App</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_export">Export to CSV</string>
+    <string name="menu_import">Import from CSV</string>
+    <string name="tasks_on_this_day">Tasks on this day</string>
+    <string name="export_completed">Export completed</string>
+    <string name="export_error">Export error</string>
+    <plurals name="import_completed">
+        <item quantity="one">Imported %d task</item>
+        <item quantity="other">Imported %d tasks</item>
+    </plurals>
+    <plurals name="import_skipped_duplicates">
+        <item quantity="one">" (skipped %d duplicate)"</item>
+        <item quantity="other">" (skipped %d duplicates)"</item>
+    </plurals>
+    <string name="import_error">Import error</string>
+    <string name="import_dialog_title">Import tasks</string>
+    <string name="import_mode_section">IMPORT MODE</string>
+    <string name="import_mode_append">Add to existing tasks</string>
+    <string name="import_mode_append_subtitle">Keep current tasks and skip duplicates</string>
+    <string name="import_mode_replace">Delete existing tasks and import from file</string>
+    <string name="import_mode_replace_subtitle">Clear the current list before loading the file</string>
+    <string name="import_confirm">Import</string>
+
+    <!-- Settings & Colors -->
+    <string name="settings_section_tasks">TASKS</string>
+    <string name="settings_section_appearance">APPEARANCE</string>
+    <string name="settings_language">Language</string>
+    <string name="select_app_language">Select app language</string>
+    <string name="language_system_default">System default</string>
+    <string name="language_system_default_format">System default (%1$s)</string>
+    <string name="language_german" translatable="false">Deutsch</string>
+    <string name="language_english" translatable="false">English</string>
+    <string name="language_spanish" translatable="false">Español</string>
+    <string name="language_french" translatable="false">Français</string>
+    <string name="language_polish" translatable="false">Polski</string>
+    <string name="section_task_details">TASK</string>
+    <string name="section_task_parameters">DETAILS</string>
+    <string name="section_task_description">DESCRIPTION</string>
+    <string name="label_date">Date</string>
+    <string name="label_time">Time</string>
+    <string name="label_end_repeat_title">Ends</string>
+    <string name="end_until_date_format">Until %1$s</string>
+    <plurals name="end_after_occurrences_summary">
+        <item quantity="one">After %d occurrence</item>
+        <item quantity="other">After %d occurrences</item>
+    </plurals>
+    <string name="section_schedule_recurrence">SCHEDULE &amp; RECURRENCE</string>
+    <string name="section_reminder_appearance">REMINDER &amp; APPEARANCE</string>
+    <string name="task_color_label">Task color</string>
+    <string name="section_recurrence_frequency">FREQUENCY</string>
+    <string name="section_recurrence_end">ENDS</string>
+    <string name="section_reminder_time">REMINDER TIME</string>
+    <string name="settings_default_time">Default time</string>
+    <string name="default_time_placeholder" translatable="false">08:00</string>
+    <string name="settings_theme">Theme</string>
+    <string name="select_app_theme">Select theme</string>
+    <string name="theme_system_default">System default</string>
+    <string name="theme_system_default_format">System default (%1$s)</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_dynamic_color">Dynamic colors (Material You)</string>
+    <string name="settings_dynamic_color_subtitle">Match app colors to your system wallpaper</string>
+    <string name="settings_app_text_color">App accent color</string>
+    <string name="color_dynamic_system">System (Material You)</string>
+    <string name="select_app_text_color">Select app accent color</string>
+    <string name="select_task_color">Select task color</string>
+    <string name="settings_section_diagnostics">DIAGNOSTICS</string>
+    <string name="scheduled_notifications">Scheduled notifications</string>
+    <string name="scheduled_notifications_subtitle">List of active alarms in the system</string>
+    <string name="no_scheduled_notifications">No scheduled notifications</string>
+    <string name="alarm_type_main">Main notification</string>
+    <string name="alarm_type_early">Early reminder</string>
+
+    <string name="color_default">Default</string>
+    <string name="color_default_task_subtitle">No background color</string>
+    <string name="color_default_app_subtitle">Default app color</string>
+    <string name="color_grey_default">Grey (Default)</string>
+    <string name="color_black">Black</string>
+    <string name="color_crimson">Crimson</string>
+    <string name="color_red">Red</string>
+    <string name="color_coral">Coral</string>
+    <string name="color_pink">Pink</string>
+    <string name="color_raspberry">Raspberry</string>
+    <string name="color_purple">Purple</string>
+    <string name="color_orchid">Orchid</string>
+    <string name="color_lavender">Lavender</string>
+    <string name="color_deep_purple">Deep Purple</string>
+    <string name="color_deep_purple_alt">Deep purple</string>
+    <string name="color_amethyst">Amethyst</string>
+    <string name="color_indigo">Indigo</string>
+    <string name="color_royal_blue">Royal Blue</string>
+    <string name="color_blue">Blue</string>
+    <string name="color_light_blue">Light Blue</string>
+    <string name="color_light_blue_alt">Light blue</string>
+    <string name="color_ocean">Ocean</string>
+    <string name="color_turquoise">Turquoise</string>
+    <string name="color_cyan">Cyan</string>
+    <string name="color_teal">Teal</string>
+    <string name="color_mint">Mint</string>
+    <string name="color_green">Green</string>
+    <string name="color_emerald">Emerald</string>
+    <string name="color_light_green">Light Green</string>
+    <string name="color_light_green_alt">Light green</string>
+    <string name="color_lime">Lime</string>
+    <string name="color_olive">Olive</string>
+    <string name="color_yellow">Yellow</string>
+    <string name="color_gold">Gold</string>
+    <string name="color_amber">Amber</string>
+    <string name="color_orange">Orange</string>
+    <string name="color_deep_orange">Deep Orange</string>
+    <string name="color_terracotta">Terracotta</string>
+    <string name="color_brown">Brown</string>
+    <string name="color_coffee">Coffee</string>
+    <string name="color_blue_grey">Blue Grey</string>
+    <string name="color_graphite">Graphite</string>
+    <string name="color_custom">Custom</string>
+    <string name="color_custom_hex_format">Custom (%1$s)</string>
+    <string name="color_tab_palette">Palette</string>
+    <string name="color_tab_custom">Custom</string>
+    <string name="color_hex_hint">HEX code</string>
+    <string name="color_apply">Apply</string>
+    <string name="color_hue_desc">Color hue</string>
+    <string name="color_sat_val_desc">Color saturation and brightness</string>
+
+    <!-- Reminder labels -->
+    <string name="reminder_title">Reminder</string>
+    <string name="reminder_none">No reminder</string>
+    <string name="reminder_at_time">At time</string>
+    <string name="reminder_5m_before">5 minutes before</string>
+    <string name="reminder_10m_before">10 minutes before</string>
+    <string name="reminder_15m_before">15 minutes before</string>
+    <string name="reminder_30m_before">30 minutes before</string>
+    <string name="reminder_1h_before">1 hour before</string>
+    <string name="reminder_day_before">1 day before</string>
+    <string name="reminder_week_before">1 week before</string>
+    <string name="reminder_custom">Custom…</string>
+    <string name="reminder_custom_title">Custom reminder</string>
+    <string name="label_before_task">before due time</string>
+    <string name="unit_title">Unit</string>
+    <string name="unit_hours">Hours</string>
+    <string name="unit_minutes">Minutes</string>
+    <string name="unit_days">Days</string>
+    <string name="unit_weeks">Weeks</string>
+    <string name="notify_prefix">"Notify: "</string>
+    <string name="notify_at_time">Notify: at time</string>
+    <string name="notify_5m_before">Notify: 5 minutes before</string>
+    <string name="notify_10m_before">Notify: 10 minutes before</string>
+    <string name="notify_15m_before">Notify: 15 minutes before</string>
+    <string name="notify_30m_before">Notify: 30 minutes before</string>
+    <string name="notify_1h_before">Notify: 1 hour before</string>
+    <string name="notify_day_before">Notify: 1 day before</string>
+    <string name="notify_week_before">Notify: 1 week before</string>
+    <plurals name="notify_custom_minutes_before">
+        <item quantity="one">Notify: %d minute before</item>
+        <item quantity="other">Notify: %d minutes before</item>
+    </plurals>
+    <plurals name="notify_custom_hours_before">
+        <item quantity="one">Notify: %d hour before</item>
+        <item quantity="other">Notify: %d hours before</item>
+    </plurals>
+    <plurals name="notify_custom_days_before">
+        <item quantity="one">Notify: %d day before</item>
+        <item quantity="other">Notify: %d days before</item>
+    </plurals>
+    <plurals name="notify_custom_weeks_before">
+        <item quantity="one">Notify: %d week before</item>
+        <item quantity="other">Notify: %d weeks before</item>
+    </plurals>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Reminders</string>
+    <string name="notification_channel_description">Channel for task reminders</string>
+    <string name="notification_early_reminder_prefix">Reminder: %1$s</string>
+    <string name="missed_reminders_title">Missed reminders</string>
+    <plurals name="missed_reminders_text">
+        <item quantity="one">You have %d overdue notification. Open the app to check it.</item>
+        <item quantity="other">You have %d overdue notifications. Open the app to check them.</item>
+    </plurals>
+
+    <!-- Google OAuth / Drive Sync -->
+    <string name="google_account_fallback_name">Google Account</string>
+    <string name="auth_error_missing_access_token">Missing Google Drive access token.</string>
+    <string name="auth_error_missing_drive_scope">Permission for the Google Drive app folder was not granted (please check the consent box).</string>
+    <string name="auth_error_sync_not_enabled">Google Drive sync is not enabled.</string>
+    <string name="auth_error_empty_result">Empty Google authorization result.</string>
+    <string name="auth_error_reconsent_required">Re-consent for Google Drive access is required.</string>
+    <string name="auth_error_missing_drive_scope_reconsent">Missing Google Drive permission (re-consent required).</string>
+    <string name="auth_error_token_fetch_format">Failed to obtain Google token: %1$s</string>
+    <string name="settings_section_account_sync">ACCOUNT &amp; SYNC</string>
+    <string name="menu_sync_now">Sync now</string>
+    <string name="sync_onboarding_title">Task synchronization</string>
+    <string name="sync_onboarding_description">Connect your Google account to automatically back up and sync your tasks across devices in a private app folder on Google Drive (without access to your other files).\n\nYou can also use the app 100% locally without signing in.</string>
+    <string name="sync_connect_google_account">Connect Google account</string>
+    <string name="sync_use_without_login">Use without signing in</string>
+    <string name="sync_local_mode_selected_toast">Local mode selected. You can connect a Google account anytime in Settings.</string>
+    <string name="sync_account_local_title">Local mode (not signed in)</string>
+    <string name="sync_account_local_subtitle">Tasks are stored only on this device. Tap to connect a Google account.</string>
+    <string name="sync_account_connected_subtitle">Connected to Google Drive • Tap to disconnect account</string>
+    <string name="sync_action_connect">Connect</string>
+    <string name="sync_action_disconnect">Disconnect</string>
+    <string name="sync_auto_sync_title">Automatic sync</string>
+    <string name="sync_auto_sync_subtitle">Sync automatically after task changes and in the background</string>
+    <string name="sync_wifi_only_title">Wi-Fi only</string>
+    <string name="sync_wifi_only_subtitle">Automatic background sync on unmetered networks only</string>
+    <string name="sync_now_title">Sync now</string>
+    <string name="sync_status_in_progress">Syncing with Google Drive…</string>
+    <string name="sync_status_never">Not synced yet</string>
+    <string name="sync_status_last_sync_format">Last synced: %1$s</string>
+    <string name="sync_status_error_format">Sync error: %1$s (tap to retry)</string>
+    <string name="sync_connected_toast_format">Connected account: %1$s</string>
+    <string name="sync_started_toast">Sync started…</string>
+    <string name="sync_loading_schedule_title">Downloading your tasks…</string>
+    <string name="sync_loading_schedule_subtitle">Syncing data from Google Drive</string>
+    <string name="sync_auth_error_toast_format">Failed to connect Google account: %1$s</string>
+    <string name="sync_disconnect_dialog_title">Disconnect Google account</string>
+    <string name="sync_disconnect_dialog_section">WHAT TO DO WITH LOCAL TASKS?</string>
+    <string name="sync_disconnect_keep_local">Keep tasks on device</string>
+    <string name="sync_disconnect_keep_local_subtitle">Switch to local mode and keep current tasks on this phone</string>
+    <string name="sync_disconnect_delete_local">Disconnect and delete local tasks</string>
+    <string name="sync_disconnect_delete_local_subtitle">Clear tasks from this device (the copy on Google Drive remains intact)</string>
+    <string name="sync_disconnected_toast">Google account disconnected</string>
+    <string name="cloud_data_preview_title">Cloud data preview</string>
+    <string name="cloud_data_preview_subtitle">View JSON file from Google Drive</string>
+    <string name="cloud_data_preview_loading">Fetching data from Google Drive…</string>
+    <string name="cloud_data_preview_empty">No sync file (reminder_tasks_v1.json) on Google Drive. Run a sync first.</string>
+    <string name="cloud_data_preview_error_format">Failed to fetch data: %1$s</string>
+    <string name="cloud_data_preview_meta_format">File: %1$s\nID: %2$s\nRevision: %3$s\nModified: %4$s\nTasks: %5$s, %6$s</string>
+    <plurals name="cloud_data_tasks_active">
+        <item quantity="one">%d active</item>
+        <item quantity="other">%d active</item>
+    </plurals>
+    <plurals name="cloud_data_tasks_deleted">
+        <item quantity="one">%d deleted</item>
+        <item quantity="other">%d deleted</item>
+    </plurals>
+    <string name="cloud_data_preview_refresh">Refresh</string>
+    <string name="cloud_data_preview_copy">Copy JSON</string>
+    <string name="cloud_data_preview_close">Close</string>
+    <string name="cloud_data_preview_copied_toast">JSON copied to clipboard</string>
+    <string name="cloud_data_delete_button">Delete from cloud</string>
+    <string name="cloud_data_delete_confirm_title">Delete cloud backup?</string>
+    <string name="cloud_data_delete_confirm_message">The sync file on Google Drive will be permanently deleted. Local tasks on your phone will remain untouched, and you can upload them to the cloud again anytime.</string>
+    <string name="cloud_data_delete_confirm_action">Delete</string>
+    <string name="cloud_data_deleted_toast">Task backup deleted from Google Drive</string>
+    <string name="cloud_data_delete_error_format">Failed to delete cloud backup: %1$s</string>
+    <string name="sync_completed_snackbar">Google Drive sync completed</string>
+    <string name="sync_failed_snackbar_format">Sync error: %1$s</string>
+    <string name="sync_no_internet_toast">No internet connection</string>
+
+    <!-- Exact alarms -->
+    <string name="exact_alarms_title">Exact alarms</string>
+    <string name="exact_alarms_status_allowed">Allowed — reminders fire on time</string>
+    <string name="exact_alarms_status_denied">Disabled — reminders may be delayed (tap to allow)</string>
+    <string name="exact_alarms_info">Exact alarms deliver notifications on time, but may slightly increase battery usage. Without this option, the system may delay reminders to save power.</string>
+    <string name="exact_alarms_warning_title">Exact alarms are disabled</string>
+    <string name="exact_alarms_warning_message">Without exact alarm permission, reminders may be delayed by the system.</string>
+    <string name="exact_alarms_open_settings">Allow</string>
+    <string name="exact_alarms_missing_snackbar">Exact alarms are disabled — reminders may be delayed</string>
+    <string name="exact_alarms_granted_snackbar">Exact alarms enabled — reminders rescheduled</string>
+    <string name="exact_alarms_settings_unavailable">Unable to open alarm settings</string>
+    <string name="exact_alarms_prompt_title">Enable exact alarms</string>
+    <string name="exact_alarms_prompt_startup_description">Exact alarms are currently disabled. Enable them in system settings so your reminders — including synced tasks — fire on time.</string>
+    <string name="exact_alarms_prompt_first_alert_description">Exact alarms are disabled in system settings. Enable them so the alert you just set fires on time instead of being delayed.</string>
+    <string name="exact_alarms_prompt_allow_action">Open alarm settings</string>
+    <string name="exact_alarms_prompt_later_action">Not now</string>
+
+    <!-- About & Licenses -->
+    <string name="menu_about">About</string>
+    <string name="settings_section_about">About</string>
+    <string name="about_section_version">Version</string>
+    <string name="about_version_name_format">Version %1$s</string>
+    <string name="about_build_time_format">Build: %1$s</string>
+    <string name="about_git_hash_format">Git: %1$s</string>
+    <string name="settings_licenses_title">Licenses &amp; open-source libraries</string>
+    <string name="settings_licenses_subtitle">App license (GPL-3.0) and third-party notices</string>
+    <string name="licenses_dialog_title">Licenses &amp; libraries</string>
+    <string name="licenses_dialog_close">Close</string>
+    <string name="licenses_dialog_content" translatable="false">Reminder\nLicense: GNU General Public License v3.0 (GPL-3.0)\n\nThird-party libraries:\n\n• AndroidX AppCompat — Apache License 2.0\n• Material Components for Android — Apache License 2.0\n• AndroidX Room — Apache License 2.0\n• AndroidX WorkManager — Apache License 2.0\n• AndroidX Credentials &amp; Google ID — Apache License 2.0\n• AndroidX SwipeRefreshLayout — Apache License 2.0\n• Retrofit &amp; Gson Converter — Apache License 2.0\n• OkHttp — Apache License 2.0\n• Gson — Apache License 2.0\n• Google Play Services Auth — Android Software Development Kit License\n\nFull license texts are available in the project repository.</string>
+</resources>

@@ -1,0 +1,92 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.Reminder" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- Status bar icon legibility fallback for pre-edge-to-edge components -->
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- Global Shape Appearances -->
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.Reminder.Rounded</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Reminder.Rounded</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.Reminder.Rounded</item>
+
+        <!-- Dialog Theme -->
+        <item name="alertDialogTheme">@style/ThemeOverlay.Reminder.AlertDialog</item>
+
+        <!-- Popup Menu Theme -->
+        <item name="listPopupWindowStyle">@style/Widget.Reminder.ListPopupWindow</item>
+        <item name="popupMenuStyle">@style/Widget.Reminder.ListPopupWindow</item>
+
+        <!-- Bottom Sheet Theme -->
+        <item name="bottomSheetDialogTheme">@style/Theme.Reminder.BottomSheetDialog</item>
+    </style>
+
+    <style name="CalendarDayOfWeekStyle">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:textAppearance">?attr/textAppearanceLabelMedium</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="Theme.Reminder.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="ThemeOverlay.Reminder.AlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Reminder.Rounded</item>
+    </style>
+
+    <style name="Widget.Reminder.ListPopupWindow" parent="Widget.AppCompat.ListPopupWindow">
+        <item name="android:popupBackground">@drawable/bg_dropdown_popup</item>
+    </style>
+
+    <style name="Theme.Reminder.BottomSheetDialog" parent="Theme.Material3.DayNight.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.Reminder.BottomSheet</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsFloating">false</item>
+    </style>
+
+    <style name="Widget.Reminder.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@android:color/transparent</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Reminder.Rounded" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Reminder.FAB" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <style name="Widget.Reminder.SectionHeader" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">8dp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textAppearance">?attr/textAppearanceLabelMedium</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+
+    <style name="Widget.Reminder.FramedCard" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="cardBackgroundColor">?attr/colorSurfaceContainerLow</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">?attr/colorOutlineVariant</item>
+    </style>
+</resources>

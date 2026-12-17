@@ -1,0 +1,29 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.Reminder" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/purple_200</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- Status bar icon legibility fallback for pre-edge-to-edge components -->
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Global Shape Appearances -->
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.Reminder.Rounded</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Reminder.Rounded</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.Reminder.Rounded</item>
+
+        <!-- Dialog Theme -->
+        <item name="alertDialogTheme">@style/ThemeOverlay.Reminder.AlertDialog</item>
+
+        <!-- Popup Menu Theme -->
+        <item name="listPopupWindowStyle">@style/Widget.Reminder.ListPopupWindow</item>
+        <item name="popupMenuStyle">@style/Widget.Reminder.ListPopupWindow</item>
+
+        <!-- Bottom Sheet Theme -->
+        <item name="bottomSheetDialogTheme">@style/Theme.Reminder.BottomSheetDialog</item>
+    </style>
+</resources>

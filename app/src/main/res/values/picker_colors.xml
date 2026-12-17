@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="picker_primary_gray">#616161</color>
+    <color name="picker_on_primary_gray">#FFFFFF</color>
+    <color name="picker_container_gray">#E0E0E0</color>
+    <color name="picker_on_container_gray">#212121</color>
+
+    <color name="picker_primary_black">#212121</color>
+    <color name="picker_on_primary_black">#FFFFFF</color>
+    <color name="picker_container_black">#E0E0E0</color>
+    <color name="picker_on_container_black">#000000</color>
+
+    <color name="picker_primary_red">#D32F2F</color>
+    <color name="picker_on_primary_red">#FFFFFF</color>
+    <color name="picker_container_red">#FFCDD2</color>
+    <color name="picker_on_container_red">#7F0000</color>
+
+    <color name="picker_primary_pink">#D81B60</color>
+    <color name="picker_on_primary_pink">#FFFFFF</color>
+    <color name="picker_container_pink">#F8BBD0</color>
+    <color name="picker_on_container_pink">#880E4F</color>
+
+    <color name="picker_primary_purple">#8E24AA</color>
+    <color name="picker_on_primary_purple">#FFFFFF</color>
+    <color name="picker_container_purple">#E1BEE7</color>
+    <color name="picker_on_container_purple">#4A148C</color>
+
+    <color name="picker_primary_deep_purple">#5E35B1</color>
+    <color name="picker_on_primary_deep_purple">#FFFFFF</color>
+    <color name="picker_container_deep_purple">#D1C4E9</color>
+    <color name="picker_on_container_deep_purple">#311B92</color>
+
+    <color name="picker_primary_indigo">#3949AB</color>
+    <color name="picker_on_primary_indigo">#FFFFFF</color>
+    <color name="picker_container_indigo">#C5CAE9</color>
+    <color name="picker_on_container_indigo">#1A237E</color>
+
+    <color name="picker_primary_blue">#1976D2</color>
+    <color name="picker_on_primary_blue">#FFFFFF</color>
+    <color name="picker_container_blue">#BBDEFB</color>
+    <color name="picker_on_container_blue">#0D47A1</color>
+
+    <color name="picker_primary_light_blue">#0288D1</color>
+    <color name="picker_on_primary_light_blue">#FFFFFF</color>
+    <color name="picker_container_light_blue">#B3E5FC</color>
+    <color name="picker_on_container_light_blue">#01579B</color>
+
+    <color name="picker_primary_cyan">#0097A7</color>
+    <color name="picker_on_primary_cyan">#FFFFFF</color>
+    <color name="picker_container_cyan">#B2EBF2</color>
+    <color name="picker_on_container_cyan">#006064</color>
+
+    <color name="picker_primary_teal">#00897B</color>
+    <color name="picker_on_primary_teal">#FFFFFF</color>
+    <color name="picker_container_teal">#B2DFDB</color>
+    <color name="picker_on_container_teal">#004D40</color>
+
+    <color name="picker_primary_green">#388E3C</color>
+    <color name="picker_on_primary_green">#FFFFFF</color>
+    <color name="picker_container_green">#C8E6C9</color>
+    <color name="picker_on_container_green">#1B5E20</color>
+
+    <color name="picker_primary_light_green">#689F38</color>
+    <color name="picker_on_primary_light_green">#FFFFFF</color>
+    <color name="picker_container_light_green">#DCEDC8</color>
+    <color name="picker_on_container_light_green">#33691E</color>
+
+    <color name="picker_primary_yellow">#AF9500</color>
+    <color name="picker_on_primary_yellow">#FFFFFF</color>
+    <color name="picker_container_yellow">#FFF9C4</color>
+    <color name="picker_on_container_yellow">#4E342E</color>
+
+    <color name="picker_primary_amber">#C77C02</color>
+    <color name="picker_on_primary_amber">#FFFFFF</color>
+    <color name="picker_container_amber">#FFECB3</color>
+    <color name="picker_on_container_amber">#4E342E</color>
+
+    <color name="picker_primary_orange">#E65100</color>
+    <color name="picker_on_primary_orange">#FFFFFF</color>
+    <color name="picker_container_orange">#FFE0B2</color>
+    <color name="picker_on_container_orange">#BF360C</color>
+
+    <color name="picker_primary_deep_orange">#D84315</color>
+    <color name="picker_on_primary_deep_orange">#FFFFFF</color>
+    <color name="picker_container_deep_orange">#FFCCBC</color>
+    <color name="picker_on_container_deep_orange">#BF360C</color>
+
+    <color name="picker_primary_brown">#6D4C41</color>
+    <color name="picker_on_primary_brown">#FFFFFF</color>
+    <color name="picker_container_brown">#D7CCC8</color>
+    <color name="picker_on_container_brown">#3E2723</color>
+</resources>

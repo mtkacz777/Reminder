@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="status_bar_bg">#FF212121</color>
+
+    <!-- Past uncompleted tasks banner in schedule view -->
+    <color name="past_info_bg">#4A431F</color>
+    <color name="past_info_icon">#FFE082</color>
+    <color name="past_info_title">#FFF3B0</color>
+    <color name="past_info_subtitle">#DDD29E</color>
+</resources>
